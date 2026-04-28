@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array in JS</title>
+    <style>
+        *{
+            font-size: 50px;
+            text-align: center;
+            background-color: cadetblue;
+            color: darkgreen;        
+            margin-top: 60px;
+        }
+            
+    </style>
+</head>
+<body>
+    <h1>
+       <u>Array's in js</u>
+    </h1>
+    <a href="./Array2.html">Array 2</a>
+    <br>
+    <br><a href="./Comparison operators.html">comparison operators</a>
+    <br><a href="./Confirm Box.html">confirm box</a>
+    <br><a href="./Function Javascript.html">Function js</a>
+    <br><a href="./if else conditions.html">if else conditions</a>
+    <br><a href="./Logical opertaors.html">Logical operators</a>
+    <br><a href="./IF statement.html">IF statement</a>
+    <br><a href="./If Else statment.html">If Else statement</a>
+
+    <script>
+        var ary =[10,20,30,40,50];
+        var sum = 0;
+        document.write("<ul>")
+            for(var a = 0; a <= 4; a++){
+                document.write("<li>"+ ary[a] + "<li>" );
+                    sum = sum + ary[a];
+            }
+            document.write("<ul>")
+                document.write("Total sum :" + sum);
+    </script>
+</body>
+</html>

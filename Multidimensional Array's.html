@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multidimensional ARRAY'S IN JS</title>
+    <STYLE>
+        *{
+            background-color: cornsilk;
+            color: darkgray;
+            font-size: 60px;
+            text-align: center;
+            margin-top: 90px;
+
+        }
+    </STYLE>
+</head>
+<body>
+    <h1>Multidimensional Array's in js </h1>
+
+    <script>
+        var ary = [
+            ["Harry" , 18 , "B.com" , "Male"],
+            ["Sarah" , 19 , "Bsc" , "FEMALE"],
+            ["Franklen" , 18 , "B.com" , "Male"],
+            ["Tommy" , 17 , "BED" , "Male"]
+        ];
+
+        // document.write("ary[2][0]");
+
+        for(var a = 0; a < 4; a++){
+            for(var b = 0; b < 4; b++){
+                document.write(ary[a][b] + " ");
+            }
+            document.write("<br>");
+
+        }
+
+
+    </script>
+</body>
+</html>
